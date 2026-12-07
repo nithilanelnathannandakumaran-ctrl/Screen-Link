@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Screen Link</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main id="home">
+  <h1>Screen Link</h1>
+  <p>Use any device as a second screen.</p>
+  <div class="cards">
+    <div class="card">
+      <b>Share this screen</b>
+      <small>On the computer you want to show</small>
+      <button id="btnHost">Start sharing</button>
+    </div>
+    <div class="card">
+      <b>Watch a screen</b>
+      <small>On the other device, enter the code</small>
+      <input id="code" inputmode="numeric" maxlength="6" placeholder="------" autocomplete="off">
+      <button id="btnWatch">Connect</button>
+    </div>
+  </div>
+</main>
+
+<section id="host" class="panel" hidden>
+  <p>On the other device open this site and enter</p>
+  <div class="code" id="hcode">······</div>
+  <div class="row">
+    <button class="alt" id="btnCopy">Copy link</button>
+    <button class="red" id="btnStop">Stop sharing</button>
+  </div>
+  <p id="hstatus">Connecting…</p>
+  <div id="pendlist" class="row"></div>
+</section>
+
+<section id="view" hidden>
+  <video id="vid" autoplay playsinline muted></video>
+  <div id="vmsg"></div>
+  <div id="bar">
+    <button class="alt" id="bSound">Sound</button>
+    <button class="alt" id="bFull">Fullscreen</button>
+    <button class="red" id="bLeave">Leave</button>
+  </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
